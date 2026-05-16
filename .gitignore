@@ -1,0 +1,28 @@
+# Environment
+.env
+.env.local
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data & DB
+chroma_db/
+*.sqlite3
+md5.txt
+
+# OS
+.DS_Store
+Thumbs.db
